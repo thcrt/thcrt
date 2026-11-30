@@ -136,6 +136,8 @@ const quotes = [
     "hey, %%friend%%!",
     "%%friend%% is pretty cool!",
     "sponsored by %%friend%%.",
+
+    "manou is cute."
 ]
 
 const replacements = {
